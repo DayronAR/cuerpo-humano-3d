@@ -5,6 +5,23 @@ Aplicación de escritorio 100 % offline hecha con **Godot 4.7.2 (GDScript)**.
 
 > Simulación educativa con valores aproximados.
 
+![Pantalla de inicio](docs/capturas/inicio.png)
+
+## Qué hace
+
+- **Explorar el cuerpo:** 11 sistemas (óseo, muscular, circulatorio, respiratorio, nervioso y más) en 3D, con búsqueda de estructuras, corte, despiece, etiquetas, modo fantasma y comparación con el cuerpo femenino.
+- **Simulaciones:** correr, fumar y comer, con frecuencia cardiaca, respiración, glucosa, lactato y temperatura en un gráfico en vivo.
+- **Cuestionario:** preguntas sobre órganos con puntaje y récord.
+- Tema claro y oscuro, edad ajustable y exportación a Windows y macOS.
+
+| Sistemas del cuerpo | Simulación de ejercicio |
+| --- | --- |
+| ![Sistema óseo](docs/capturas/sistemas.png) | ![Simulación de correr](docs/capturas/simulacion.png) |
+
+**Tecnologías:** Godot 4 (GDScript), Python y Blender para procesar los modelos 3D, datos en JSON.
+
+Proyecto del curso de Ingeniería de Software, UPeU campus Juliaca. Desarrollo: Dayron Apaza Rodriguez.
+
 ---
 
 ## 1. Requisitos de desarrollo (macOS, Apple Silicon)
